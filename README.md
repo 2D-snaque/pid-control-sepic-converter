@@ -5,7 +5,7 @@ Simulation of a SEPIC DC-DC converter with closed-loop PID control, comparing a 
 ![SEPIC simulation](sepic.png)
 
 ## Overview
-I modelled a SEPIC converter in MATLAB and LTspice and designed a PID controller for it. I tuned the controller two ways and compared the results:
+I modelled a SEPIC converter in MATLAB and LTspice and designed a PID controller for it. The converter was designed with an operating point of 15V at 2A. I tuned the controller two ways and compared the results:
 1. **Ziegler-Nichols closed-loop method**
 2. **MATLAB's built-in plant identification and PID tuning tools**
 
